@@ -197,3 +197,4 @@ requests==2.31.0
 Made with 🔮 by CRICASTRO · Cricket meets the Cosmos
 
 </div>
+"# cricastro" 
